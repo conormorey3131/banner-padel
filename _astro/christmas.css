@@ -1,0 +1,166 @@
+/* CHRISTMAS 2026 — remove this file after 3 January, along with the matching HTML blocks. */
+#christmas-hours,
+#christmas-kids,
+.christmas-venue-hours,
+.christmas-aside-hours {
+  scroll-margin-top: 7rem;
+}
+
+.christmas-hours-grid,
+.christmas-kids-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.christmas-poster {
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #061633;
+}
+
+.christmas-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.christmas-hours-list {
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.christmas-hours-list > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.christmas-hours-list > div:last-child {
+  border-bottom: 0;
+}
+
+.christmas-hours-list dt {
+  font-family: "Sora", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.christmas-hours-list dd {
+  margin: 0;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  color: rgba(250, 249, 246, 0.7);
+  text-align: right;
+}
+
+.christmas-hours-list .is-closed dd {
+  color: #ffd502;
+  font-family: "Sora", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.christmas-price-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.christmas-price-card {
+  border: 1px solid #e3e0d8;
+  border-radius: 1rem;
+  background: #fff;
+  padding: 1.5rem 1.6rem;
+}
+
+.christmas-price-card p:first-child {
+  font-family: "Sora", ui-sans-serif, system-ui, sans-serif;
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+
+.christmas-offer-points {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.christmas-offer-points li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.christmas-offer-points span[aria-hidden="true"] {
+  color: #061633;
+  font-weight: 700;
+}
+
+.christmas-aside-hours {
+  margin-top: 1.25rem;
+}
+
+.christmas-aside-hours .christmas-hours-list {
+  border-color: #e3e0d8;
+}
+
+.christmas-aside-hours .christmas-hours-list > div {
+  border-color: #e3e0d8;
+  padding: 0.7rem 0;
+}
+
+.christmas-aside-hours .christmas-hours-list dt,
+.christmas-aside-hours .christmas-hours-list dd {
+  font-size: 0.875rem;
+}
+
+.christmas-aside-hours .christmas-hours-list dd {
+  color: #5c6b83;
+}
+
+.christmas-aside-hours .christmas-hours-list .is-closed dd {
+  color: #061633;
+}
+
+.christmas-venue-hours {
+  margin-top: 2rem;
+}
+
+@media (min-width: 40rem) {
+  .christmas-price-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .christmas-hours-grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  .christmas-kids-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .christmas-hours-list > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+
+  .christmas-hours-list dd {
+    text-align: left;
+  }
+}
